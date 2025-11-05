@@ -1,0 +1,151 @@
+                IE415 Project Planning Report (Group Submission)
+                              Course: Control of Autonomous Systems (IE415)
+
+GROUP INFORMATION
+
+• Group Name / Number: –
+
+• Chosen Platform: Android
+
+Team Members:
+
+• Bhavya Shah (202201366)
+
+• Siddhant Gupta (202201272)
+
+• Sagar Surati (202201033)
+
+• Kanishk Kunj (202201080)
+
+PART 1: DISCUSSIONS SO FAR
+
+Core Components
+
+• Mobile Application Development: Android app integrating both Dead Reckoning (DR) and SLAM for navi-
+  gation.
+
+• Dead Reckoning: Position estimation using accelerometer, gyroscope, and magnetometer; analyzing drift over
+  time.
+
+• SLAM Module: ARCore-based fusion of IMU and camera data for localization and mapping.
+
+• Trajectory Visualization: Display DR and SLAM traces with corrections highlighted.
+
+• Documentation: Detailed technical report including methodology, plots, and comparisons.
+
+• Deliverables: Demo video (3–5 mins) and public GitHub repository.
+
+References Consulted
+
+• GitHub repositories on DR using IMU and magnetometer
+
+• DeadReckoning open-source code
+
+• ARCore documentation and code samples
+
+• Course lecture videos
+
+Design Ideas
+
+• Separate canvases to compare DR and SLAM.
+
+• Simultaneous overlay of DR and SLAM trajectories.
+
+• Common file format for data logging.
+
+• UI tools for reset, overlay toggle, and error metrics.
+
+• Use of colors or animations to highlight trajectory differences.
+
+
+                                                           1
+Debates and Decisions
+
+• Main debate on sensor fusion complexity and visualization techniques.
+
+• Adopted complementary filter for DR fusion as a simple starting point.
+
+• Selected Android due to ARCore support and accessibility.
+
+• Group decisions taken collectively, balancing feasibility and consensus.
+
+PART 2: EXECUTION PLAN (INITIAL OUTLINE)
+
+Member Responsibilities
+
+• Sagar: Set up GitHub repository with folder structure and README, track progress, define API contracts,
+  research sensor fusion libraries.
+
+• Kanishk: Build mobile app skeleton, enable background logging, prototype trajectory visualization in 2D/AR.
+
+• Bhavya: Implement ARCore SLAM session for real-time localization.
+
+• Sagar: Collect IMU data, study fusion techniques for improved DR accuracy.
+
+Three-Week Plan
+
+Week 1: Research & Prototyping
+
+• Implement basic DR with accelerometer and gyroscope.
+
+• Test drift effects in position tracking.
+
+• Develop simple AR app to validate SLAM pose tracking.
+
+• Define data structures and UI for DR and SLAM outputs.
+
+Week 2: Sensor Fusion & Integration
+
+• Apply complementary filter for improved DR accuracy.
+
+• Integrate DR and SLAM into a single app.
+
+• Enable simultaneous trajectory visualization.
+
+• Add data logging for sensor readings and positions.
+
+Week 3: Visualization & Testing
+
+• Refine UI with color, line style, and reset option.
+
+• Test app in varied environments (hallway, cluttered room).
+
+• Analyze logs and compare DR vs. SLAM accuracy.
+
+• Compute end-point errors, drift, and positional accuracy.
+
+Current Challenges
+
+• IMU sensor calibration and drift management.
+
+• ARCore device compatibility issues.
+
+• Real-time synchronization between DR and SLAM.
+
+                                                        2
+Next Week’s Demo
+
+• Live DR-based trajectory plotting.
+
+• Sample code with sensor events.
+
+• Draft UI wireframe.
+
+• Updated task breakdown and encountered issues.
+
+PART 3: REFLECTIONS
+
+• Sagar: Managing GitHub repository and API design improved my teamwork and communication skills.
+
+• Kanishk: Researching SLAM and integrating ARCore enhanced my technical knowledge of localization.
+
+• Bhavya: Focus on IMU data collection and fusion sharpened my technical and collaborative skills.
+
+• Siddhant: App organization, logging, and coordination responsibilities developed my project management and
+  leadership abilities.
+
+
+
+
+                                                      3
+

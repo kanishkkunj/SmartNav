@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent">
+
+  <android.opengl.GLSurfaceView
+    android:id="@+id/cameraSurface"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" />
+
+  <com.smartnav.app.views.TopDownPlotView
+    android:id="@+id/plotView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="0dp"
+    android:clickable="false" />
+
+  <Button
+    android:id="@+id/btnReset"
+    android:text="Reset"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="top|end"
+    android:layout_margin="12dp" />
+
+  <LinearLayout
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom|start"
+    android:layout_margin="12dp">
+    <CheckBox
+      android:id="@+id/toggleDR"
+      android:text="DR"
+      android:checked="true"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content" />
+    <CheckBox
+      android:id="@+id/toggleSLAM"
+      android:text="SLAM"
+      android:checked="true"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content" />
+  </LinearLayout>
+
+  <TextView
+    android:id="@+id/txtMetrics"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom|end"
+    android:layout_margin="12dp"
+    android:textColor="#FFFFFFFF"
+    android:textSize="14sp"
+    android:text="E: -- m" />
+
+</FrameLayout>
+
+

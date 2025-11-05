@@ -1,0 +1,222 @@
+      IE415: Control of Autonomous Systems
+Smartphone-Based Dead Reckoning vs SLAM Navigation
+                Project Description
+                                 Instructor: Sujay Kadam
+                                        Autumn 2025
+
+
+
+     Suggested Project Title (you can choose your own title and app name)
+
+     SmartNav: Comparing Dead Reckoning and SLAM-Based Localiza-
+     tion on Mobile Devices
+
+
+1.     Objective
+
+     Project Objective
+
+     To develop a smartphone application that uses both Inertial Dead
+     Reckoning (DR) and a SLAM-based method for localization, allow-
+     ing comparison of the two approaches in real-world environments.
+
+
+2.     Conceptual Motivation
+This project embodies key concepts from the course, including:
+   • State estimation using inertial sensors.
+   • The limitations of Dead Reckoning (e.g., drift accumulation).
+   • SLAM methods that use environmental anchors for correction.
+   • Practical comparison of sensor-based vs. vision-based localization.
+
+
+3.     Project Deliverables
+     1. A functional mobile app (iOS or Android) implementing DR and SLAM.
+     2. A 3–5 minute demo video explaining and showcasing the app.
+     3. A written technical report (4–6 pages).
+     4. GitHub repository with source code and README.
+
+
+4.     App Capabilities
+     • Real-time motion tracking using phone sensors.
+     • SLAM integration via ARKit (iOS) or ARCore (Android), or any other method
+     • Visual overlay of both DR and SLAM trajectories.
+     • Optional: session logging and map visualization.
+
+                                               1
+5.    Timeline
+
+     Recommended Weekly Milestones
+
+        • Week 1-2: Team formation, GitHub setup, platform choice.
+        • Week 3-5: Building the app scaffold to integrate features in
+          future, basic sensor reading.
+        • Week 6-8: Design UI, visualization, save/load support, velocity
+          and display readout, plots from IMU.
+        • Week 9-10: Implement Dead Reckoning using sensors.
+        • Week 11-12: Integrate SLAM and compare paths, fine tune UI
+          and functionality.
+        • Week 13: Report writing, demo recording, final testing, Final
+          submission.
+
+
+6.    Submission Format
+A detailed PDF report containing:
+   • GitHub repository link (public or invited access).
+   • Video link (YouTube unlisted video as well as a downloadable Google Drive link).
+        1. Clear demonstration of the app functionality.
+        2. Walkthrough of DR vs SLAM comparison in a real environment (e.g., hallway, lab).
+   • Technical details of your app’s implementation (focusing on the calculations, theory that you
+     have used), and brief about your app development.
+        1. Abstract and problem statement.
+        2. Methodology: DR implementation, SLAM integration details.
+        3. Concepts applied: filtering, mapping, state estimation.
+        4. Performance analysis: drift growth in DR vs correction in SLAM.
+        5. Figures: overlay plots of path traces, screenshots from the app.
+        6. Learnings: technical insights, conceptual understanding.
+        7. References: all reused code or AI tools must be attributed properly.
+
+
+7.    Evaluation Rubric
+
+     Marks Distribution
+
+      Component                  Marks
+      Conceptual accuracy        25%
+      DR implementation          15%
+      SLAM integration           15%
+      Comparison and analysis    20%
+      App usability/design       10%
+      Report quality             10%
+      Demo video + GitHub         5%
+
+
+
+8.    Permitted Aids
+     • Use of generative AI (ChatGPT, GitHub Copilot) is allowed with proper attribution.
+
+
+                                                 2
+     • Open-source code may be reused (MIT, Apache, BSD) with clear references.
+
+
+9.     Useful Resources
+     • Dead Reckoning GitHub
+     • Apple ARKit
+     • Google ARCore
+     • CoreMotion (iOS)
+     • SensorManager (Android)
+
+
+10.     FAQs
+
+     Frequently Asked Questions
+
+     Q1: Can students use external libraries?
+     Yes, provided they are open-source and correctly attributed.
+     Q2: What if a group cannot get SLAM working?
+     Encourage them to explain what they attempted, reuse public demos
+     for analysis, and deeply compare conceptual differences.
+     Q3: Are React Native apps allowed?
+     Yes, especially if sensor plugins (e.g., ‘react-native-sensors‘, ‘expo-
+     sensors‘) are used. Native bridges can be used for AR integration.
+     Q4: Should mentors evaluate the code?
+     Not line-by-line. Instead, assess understanding, architecture clarity,
+     and how the implementation reflects course concepts.
+     Q5: What is the minimum expected for DR and SLAM?
+     DR: Live or simulated trajectory using inertial sensors.
+     SLAM: At least a simple ARKit/ARCore-based positional overlay, even
+     if reusing tutorials.
+
+
+
+
+                                                   3
+11.   Why This Project?
+      (A Note to Students Aspiring for High-Impact Careers)
+
+   Beyond the MERN Stack Plateau
+
+   You’ve mastered React, MongoDB, and Node.js — that’s great! But
+   now it’s time to push beyond. This project is your chance to enter a
+   space few others dare to explore: building intelligent, sensor-aware
+   systems that are used in robotics, AR/VR, drones, autonomous vehi-
+   cles, and more.
+
+
+1. Sensor Fusion and Estimation Thinking
+Learn how machines perceive motion and space using noisy sensor data. You’ll explore:
+   • Inertial estimation, Kalman filters, drift analysis.
+   • Concepts that power Tesla Autopilot, Google Research tools, and drone navigation.
+
+2. SLAM System Integration
+Use visual-inertial SLAM frameworks (like ARKit/ARCore) to:
+   • Map your surroundings.
+   • Correct dead reckoning drift using landmarks.
+   • Understand key SLAM terms: loop closure, feature tracking, pose estimation.
+   • SLAM is foundational in cutting-edge startups (Robotics, XR, IoT, Defense), and is highly
+      valued by R&D teams at Apple, Meta Reality Labs, NVIDIA, and Qualcomm.
+
+3. Beyond Frontend: Native + Sensor Programming
+You’ll touch low-level APIs and SDKs to access phone sensors, giving you:
+   • Practical exposure to embedded/mobile system development.
+   • A rare skillset that merges product and core engineering.
+   • Shows depth beyond frontend/backend — great for product teams, embedded systems, and
+       full-stack+ roles.
+
+4. Responsible Use of Generative AI
+Learn to use ChatGPT, GitHub Copilot, and open-source tools responsibly:
+   • Not just to copy code, but to understand, adapt, and improve it.
+   • Learn how to attribute code and collaborate ethically.
+   • This is the exact skill top firms now assess — how well engineers leverage AI as a co-pilot
+     without losing engineering judgment.
+
+5. Full Product Mindset
+Build a working app with:
+   • Real-time motion tracking.
+   • A clean UI with overlays for SLAM and DR.
+   • A pipeline from sensors to user display to detailed technical analysis.
+   • This positions them as applied engineers, not just coders — ideal for product companies,
+      deep-tech, and funded startups.
+
+
+
+
+                                               4
+6. Collaboration and Communication
+You’ll develop:
+   • Git discipline, teamwork etiquette.
+   • Communication skills via reports and a crisp demo video.
+   • Communicative, team-friendly, polished engineers are highly preferred in high-paying roles.
+
+   Why this project could be a differentiator?
+
+   Imagine adding this to your CV:
+   “Built a smartphone app combining Dead Reckoning and SLAM
+   using onboard sensors to demonstrate real-time motion tracking
+   and localization correction — fully implemented, analyzed, and
+   open-sourced.”
+   That’s the kind of line that would potentially get a recruiter’s atten-
+   tion.
+
+
+Create Your Niche — and Command the Package You Deserve
+
+                MERN Stack Developer            SmartNav Developer
+                CRUD apps                       Real-time spatial systems
+                UI/UX only                      Embedded sensors + visualization
+                Saturated job pool              Rare expertise, high demand
+                Web-centric CV                  Robotics/AR-ready portfolio
+
+
+   This project could help you stand out for roles in:
+   • Computer Vision, SLAM R&D (Foundational Skill in many applied roles)
+   • Robotics, Drones, Autonomous Systems (many Aerospace and Defence Start-Ups)
+   • AR/VR/XR Development (Apple, Meta, Snap)
+   • Full-stack Plus (Cloud + Edge)
+   • High-paying deeptech and product startups
+
+
+
+
+                                                 5
+
